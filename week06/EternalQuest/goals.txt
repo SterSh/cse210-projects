@@ -1,0 +1,4 @@
+15
+SimpleGoal:simple goal|this is a simple goal|1|True
+EternalGoal:eternal goal|this is an eternal goal|2
+ChecklistGoal:checklist goal|this is a checklist goal|3|5|3|3
